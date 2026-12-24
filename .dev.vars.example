@@ -1,0 +1,4 @@
+# Yerel geliştirme için şifreyi buraya yazabilirsiniz.
+# Canlı ortamda .dev.vars yerine "npx wrangler secret put ADMIN_PASSWORD" kullanın!
+# ADMIN_PASSWORD=buraya_guclu_bir_sifre_yazin
+# SESSION_SECRET=buraya_rastgele_uzun_bir_anahtar_yazin
